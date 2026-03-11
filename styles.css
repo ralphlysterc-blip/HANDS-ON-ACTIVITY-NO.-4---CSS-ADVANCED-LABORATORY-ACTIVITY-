@@ -1,0 +1,143 @@
+/* ================================
+   1. CSS VARIABLES
+================================ */
+:root{
+  --primary:#2563eb;
+  --accent:#f97316;
+  --text:#222;
+  --bg:#f9fafb;
+  --radius:14px;
+  --shadow:0 12px 24px rgba(0,0,0,0.12);
+  --title-size:clamp(2rem,5vw,3rem);
+}
+
+/* ================================
+   GLOBAL
+================================ */
+body{
+  font-family:Arial, sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+}
+img{width:100%; border-radius:var(--radius);}
+
+/* ================================
+   HEADER
+================================ */
+.header{
+  position:sticky; top:0;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 2rem;
+  box-shadow:var(--shadow);
+  z-index:100;
+}
+.logo{font-size:1.5rem;color:var(--primary);}
+.header-actions{display:flex;align-items:center;gap:1rem;}
+.btn-login{padding:.5rem 1rem;border:none;background:var(--primary);color:white;border-radius:var(--radius);cursor:pointer;transition:transform .3s;}
+.btn-login:hover{transform:scale(1.1);}
+.cart{position:relative;font-size:1.5rem;cursor:pointer;}
+.cart-badge{position:absolute;top:-8px;right:-10px;background:var(--accent);color:white;font-size:.7rem;padding:3px 6px;border-radius:50%;}
+
+/* ================================
+   HERO
+================================ */
+.hero{
+  text-align:center;
+  padding:5rem 2rem;
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;width:300px;height:300px;
+  background:rgba(255,255,255,0.1);
+  border-radius:50%;
+  top:-80px; left:-80px;
+}
+.hero::after{
+  content:"";
+  position:absolute;width:200px;height:200px;
+  background:rgba(255,255,255,0.08);
+  border-radius:50%;
+  bottom:-60px; right:-60px;
+}
+.hero-title{font-size:var(--title-size);animation:fadeIn 1s ease;}
+.hero-title span{color:var(--accent);}
+.hero-desc{max-width:600px;margin:1rem auto 2rem;opacity:.9;}
+.btn-primary{padding:.8rem 2rem;border:none;background:var(--accent);color:white;border-radius:var(--radius);cursor:pointer;transition:transform .3s, box-shadow .3s;}
+.btn-primary:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+@keyframes fadeIn{from{opacity:0; transform:translateY(20px);}to{opacity:1; transform:translateY(0);}}
+
+
+.filters{
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  padding:2rem;
+  flex-wrap:wrap;
+}
+.filters input[type="radio"]{display:none;}
+.pill{
+  border:none;padding:.5rem 1.2rem;border-radius:50px;background:#e5e7eb;cursor:pointer;transition:.3s;
+}
+.pill:hover{background:#2563eb;color:white;}
+#all:checked ~ .filters label[for="all"],
+#laptops:checked ~ .filters label[for="laptops"],
+#headphones:checked ~ .filters label[for="headphones"],
+#accessories:checked ~ .filters label[for="accessories"]{
+  background:var(--accent);
+  color:white;
+}
+
+
+.products{padding:2rem;}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+}
+
+#laptops:checked ~ .products .product-card:not(.laptop),
+#headphones:checked ~ .products .product-card:not(.headphones),
+#accessories:checked ~ .products .product-card:not(.accessories){
+  display:none;
+}
+
+
+.product-card{
+  background:white;
+  padding:1rem;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:transform .3s;
+  position:relative;
+}
+.product-card:hover{transform:translateY(-8px);}
+.meta{font-size:.9rem;opacity:.7;}
+.price{margin:10px 0;}
+.price .new{font-weight:bold;color:var(--primary);}
+.price .old{text-decoration:line-through;color:gray;margin-left:8px;}
+.rating{font-size:.9rem;margin-bottom:10px;}
+.btn-cart{width:100%;padding:.6rem;border:none;background:var(--primary);color:white;border-radius:var(--radius);cursor:pointer;transition:.3s;}
+.btn-cart:hover{background:var(--accent);transform:scale(1.05);}
+.btn--added{background:green;}
+
+
+.sale::before{content:"SALE";position:absolute;top:10px;left:10px;background:var(--accent);color:white;padding:3px 8px;font-size:.7rem;border-radius:4px;}
+.low-stock::after{content:"LOW STOCK";position:absolute;top:10px;right:10px;background:red;color:white;font-size:.7rem;padding:3px 8px;border-radius:4px;}
+[data-rating^="4.8"]{border:2px dashed gold;}
+
+
+@media(max-width:640px){
+  .header{padding:1rem;}
+  .hero{padding:3rem 1rem;}
+  .btn-login{padding:.4rem .8rem;}
+  .product-grid{gap:1rem;}
+  .filters{gap:.5rem;}
+}

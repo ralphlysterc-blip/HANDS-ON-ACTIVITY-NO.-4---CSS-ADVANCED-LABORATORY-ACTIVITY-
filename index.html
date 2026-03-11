@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechMart Online Store</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<input type="radio" name="category" id="all" checked>
+<input type="radio" name="category" id="laptops">
+<input type="radio" name="category" id="headphones">
+<input type="radio" name="category" id="accessories">
+
+
+<header class="header">
+  <h1 class="logo"> 🛒 <strong>TechMart</strong></h1>
+  <div class="header-actions">
+    <button class="btn-login">Login</button>
+    <div class="cart">🛒 <span class="cart-badge">3</span></div>
+  </div>
+</header>
+
+
+<section class="hero">
+  <h1 class="hero-title">Upgrade Your <span>Tech Life</span></h1>
+  <p class="hero-desc">Discover powerful laptops, premium headphones, and accessories designed for productivity.</p>
+  <button class="btn-primary">Shop Now</button>
+</section>
+
+<section class="filters">
+  <label for="all" class="pill">All</label>
+  <label for="laptops" class="pill">Laptops</label>
+  <label for="headphones" class="pill">Headphones</label>
+  <label for="accessories" class="pill">Accessories</label>
+</section>
+
+
+<section class="products">
+  <div class="product-grid">
+
+
+    <div class="product-card laptop sale" data-rating="4.9">
+      <img src="5-54-1024x679.jpg" alt="Laptop">
+      <h3>Acer laptop Swift 3</h3>
+      <p class="meta">Intel i7 • 16GB RAM • 512GB SSD</p>
+      <div class="price"><span class="new">₱30,000</span><span class="old">₱40,000</span></div>
+      <div class="rating">⭐ 4.9</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+     <div class="product-card laptop sale" data-rating="4.9">
+      <img src="Lenovo-2C-IdeaPad-1-1024x1024.png" alt="Laptop">
+      <h3>Lenovo
+      <p class="meta">Intel i7 • 16GB RAM • 512GB SSD</p>
+      <div class="price"><span class="new">₱35,000</span><span class="old">₱40,000</span></div>
+      <div class="rating">⭐ 4.9</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card headphones" data-rating="4.7">
+      <img src="gallery-1-pro-x-2-lightspeed-gaming-headset-black.png" alt="Headphones">
+      <h3>PRO X 2 Wireless Gaming Headset with Graphene | Logitech G</h3>
+      <p class="meta">Wireless • 40hr battery</p>
+      <div class="price"><span class="new">₱1,000</span></div>
+      <div class="rating">⭐ 4.7</div>
+      <button class="btn-cart btn--added">Added</button>
+    </div>
+
+
+    <div class="product-card accessories low-stock" data-rating="4.6">
+      <img src="OIP.webp" alt="Mouse">
+      <h3>Gaming Mouse Pro</h3>
+      <p class="meta">RGB • 16000 DPI</p>
+      <div class="price"><span class="new">₱779</span></div>
+      <div class="rating">⭐ 4.6</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+
+    <div class="product-card accessories" data-rating="4.8">
+      <img src="cn-11134207-7r98o-ltdkjngr51nxff.jpg" alt="Keyboard">
+      <h3>Aula F75 Mechanical Keyboard</h3>
+      <p class="meta">Blue Switch • RGB</p>
+      <div class="price"><span class="new">₱1,299</span></div>
+      <div class="rating">⭐ 4.8</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+
+    <div class="product-card headphones sale" data-rating="4.9">
+      <img src="JBL_FLIP6RD-768x713.jpg" alt="Speaker">
+      <h3>JBL Speaker</h3>
+      <p class="meta">Waterproof • 20hr Battery</p>
+      <div class="price"><span class="new">₱999</span><span class="old">₱1,299</span></div>
+      <div class="rating">⭐ 4.9</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+
+    <div class="product-card accessories low-stock" data-rating="4.6">
+      <img src="5ac6d34b-7d81-4123-9dfd-179cace128d7_1.e78c5943eec03641f4c61e40823b3470.webp" alt="Charger">
+      <h3>Fast Charger 65W</h3>
+      <p class="meta">USB-C • Compact</p>
+      <div class="price"><span class="new">₱299</span></div>
+      <div class="rating">⭐ 4.6</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+
+    <div class="product-card accessories" data-rating="4.8">
+       <img src="1080P-Full-HD-Webcam-Auto-Focusing-Web-Camera-Full-HD-Cam-Microphone-for-Live-streaming-Video-Calling_66707777-9752-4040-a693-93a5ccb53d85.4ad49f6f.avif" alt="Webcam">
+      <h3>HD Webcam</h3>
+      <p class="meta">1080p • Auto Focus</p>
+      <div class="price"><span class="new">₱1,779</span></div>
+      <div class="rating">⭐ 4.8</div>
+      <button class="btn-cart">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
